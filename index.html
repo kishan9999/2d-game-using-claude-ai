@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Gujarat Grand Prix</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1 class="game-title">Gujarat Grand Prix</h1>
+
+  <div id="game-container">
+    <canvas id="gameCanvas" width="900" height="600"></canvas>
+
+    <div id="countdown-text" class="countdown hidden"></div>
+    <div id="collision-message" class="collision-msg hidden">bro you are silly 😅</div>
+    <div id="stuck-message" class="stuck-msg hidden"></div>
+
+    <div id="hud" class="hidden">
+      <span class="hud-player">P1 <b id="hud-speed">0</b> | Lap <b id="hud-lap">1 / 3</b></span>
+      <span id="hud-player2" class="hud-player hidden">P2 <b id="hud-speed2">0</b> | Lap <b id="hud-lap2">1 / 3</b></span>
+      <span>Time: <b id="hud-timer">0.0s</b></span>
+      <span id="hud-track"></span>
+      <button id="btn-mute" class="hud-btn">Mute</button>
+    </div>
+
+    <div id="screen-menu" class="screen">
+      <h2>Main Menu</h2>
+      <button id="btn-start-1p" class="menu-btn">1 Player</button>
+      <button id="btn-start-2p" class="menu-btn">2 Player</button>
+      <button id="btn-exit" class="menu-btn">Exit</button>
+    </div>
+
+    <div id="screen-exit" class="screen hidden">
+      <h2>Thanks for playing!</h2>
+      <button id="btn-exit-back" class="menu-btn">Back to Menu</button>
+    </div>
+
+    <div id="screen-car-select" class="screen hidden">
+      <h2 id="car-select-title">Select Car</h2>
+      <div id="car-select-list" class="select-list"></div>
+      <button id="btn-car-back" class="menu-btn secondary">Back</button>
+    </div>
+
+    <div id="screen-track-select" class="screen hidden">
+      <h2>Select Track</h2>
+      <div id="track-select-list" class="select-list"></div>
+      <button id="btn-track-back" class="menu-btn secondary">Back</button>
+    </div>
+
+    <div id="screen-end" class="screen hidden">
+      <h2 id="end-title">Finished!</h2>
+      <p>Time: <span id="end-time"></span></p>
+      <p>Best: <span id="end-best"></span></p>
+      <button id="btn-play-again" class="menu-btn">Play Again</button>
+      <button id="btn-back-menu" class="menu-btn secondary">Back to Menu</button>
+    </div>
+  </div>
+
+  <p class="controls-hint">1 Player: Arrow keys or WASD. 2 Player: P1 = Arrow keys, P2 = WASD. Up/W = accelerate, Down/S = brake/reverse, Left-Right/A-D = steer</p>
+
+  <script src="js/track.js"></script>
+  <script src="js/car.js"></script>
+  <script src="js/ambient.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/input.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
