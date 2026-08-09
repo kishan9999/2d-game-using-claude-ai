@@ -64,6 +64,15 @@ body {
   letter-spacing: 1px;
 }
 
+.menu-credit {
+  margin: -8px 0 6px;
+  font-size: 0.95rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #ffd7a8;
+  opacity: 0.85;
+}
+
 .menu-btn {
   padding: 12px 32px;
   font-size: 1.05rem;
